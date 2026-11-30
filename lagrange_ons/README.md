@@ -11,12 +11,10 @@ Opções: `--inicio N` (outro recorte de 60 dias), `--dias`, `--mc` (sorteios do
 `--sintetico` só testa o pipeline offline (não usar nos resultados).
 
 ## Arquivos
-- `aquisicao_ons.py` — fornecido pelo professor (API CKAN + pré-processamento)
+- `aquisicao_ons.py` — (API CKAN + pré-processamento)
 - `lagrange.py` — Li(t), Pn(t), Pm, P1, P2, P3 e métricas (implementação própria)
 - `validacao.py` — validação cruzada com scipy / numpy.interp
 - `experimentos.py` — Cenários A e B, Monte Carlo, estabilidade, figuras
 - `relatorio.py` — gera o relatório com os números reais
 - `main.py` — executa tudo
 
-## Antes de entregar
-Preencher os nomes da dupla no relatório, conferir o texto da análise com seus resultados e revisar o limite de 4 páginas.

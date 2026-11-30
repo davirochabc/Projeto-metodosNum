@@ -1,6 +1,3 @@
-"""
-Cenários A e B, métricas e figuras (Seção 3 e 4 da especificação).
-"""
 import os
 from typing import Dict, List
 import numpy as np
@@ -16,14 +13,13 @@ CORES = {"Pm (global)": "#d62728", "P1": "#1f77b4", "P2": "#2ca02c", "P3": "#946
 ESTILOS = {"Pm (global)": "-", "P1": "--", "P2": "-.", "P3": ":"}
 
 
-# ---------------------------------------------------------------- cenários
 def cenario_A(t, y, k):
     """Nós = pontos a cada k dias. Validação = ocultos dentro de [t_0, t_último nó]."""
     idx = np.arange(0, len(t), k)
     nos, v = t[idx], y[idx]
     mask = np.ones(len(t), bool)
     mask[idx] = False
-    mask &= (t > nos[0]) & (t < nos[-1])          # só interpolação (sem extrapolar)
+    mask &= (t > nos[0]) & (t < nos[-1])          
     return nos, v, t[mask], y[mask]
 
 

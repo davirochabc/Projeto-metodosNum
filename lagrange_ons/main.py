@@ -1,13 +1,3 @@
-"""
-Trabalho 2 — Interpolação de Lagrange em séries do ONS (carga do Nordeste).
-
-Uso:
-    python main.py                 # baixa os dados do ONS via API CKAN (padrão)
-    python main.py --inicio 0 --dias 60 --ano 2025
-    python main.py --csv arquivo.csv      # CSV baixado manualmente (só para depuração)
-    python main.py --sintetico            # teste offline do pipeline (NÃO usar no relatório)
-Saídas em ./saida: figuras, tabelas CSV e relatorio_lagrange.docx
-"""
 import argparse, os, json
 import numpy as np
 from dados import carregar
